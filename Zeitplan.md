@@ -5,7 +5,7 @@
 | 7.10   | Ideenfindung, Problembeschreibung  |
 | 14.10   | Domänenmodell, Projektplan, Trello-Board  |
 | 21.10   | Exposé, Marktrecherche  |
-| 28.10   | Stakeholderanalyse, Erfordernisse und Anforderungen|
+| 28.10   | Stakeholderanalyse, Anforderungen|
 | 4.11   | Zielhierarchie, Alleinstellungsmerkmale,Risiken, PoC, Präsentationsfolien|
 | 11.11   |**1. Audit** |
 | 18.11   | Anwendungslogik entwickeln, Bibliotheken und Frameworks auswählen, Modellierungen und Modellierungsbegründungen definieren  |
