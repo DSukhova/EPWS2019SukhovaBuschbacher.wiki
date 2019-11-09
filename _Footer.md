@@ -1,1 +1,1 @@
-Hi! 
+Autoren: Julien Buschbacher und Dina Sukhova
