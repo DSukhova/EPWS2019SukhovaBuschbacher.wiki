@@ -1,4 +1,4 @@
-# Anforderungen
+##  Anforderungen
 1.1 Der Benutzer kann Adresse oder GPS-Koordinaten eingeben.
 1.2 Der Benutzer muss die Möglichkeit haben die aktuelle Route zu unterbrechen und eine neue Adresse oder Koordinaten einzugeben.
 1.3 Der aktuelle Standort des Benutzers muss ermittelt werden.
@@ -8,7 +8,7 @@
 1.7 Nachdem die Adresse festgelegt wurde, erhält der Benutzer aktualisierte Anweisungen jedes Mal, wenn die einzelnen Abschnitte erreicht sind.
 1.8 Bei mehreren alternativen Routen hat der Benutzer die Möglichkeit, die am besten geeignete auszuwählen
 
-# Technische/Architekturelle Spezifikation
+##  Technische/Architekturelle Spezifikation
 2.0 Das System soll verschiedenen Anforderungen unterliegen, welche für seine grundlegendsten und definierenden Funktionen, oder Kern-Features, notwendig sind.
 2.1 Das System soll dem Benutzer kurz nach der Zieleingabe in Augmented Reality vermitteln, in welche Richtungen er gehen muss, um sein Ziel effizient zu erreichen.
 2.2 Das System benötigt eine Schnittstelle für GPS, Navigationsdaten und Routen.
