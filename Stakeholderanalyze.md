@@ -1,13 +1,15 @@
 # Stakeholderanalyze
-
+(E) - Einzelperson
+(O) - Organisation
 | Stakeholder  | Ziele/Interesse |
 | ------------- | ------------- |
-| Touristen | Können in unbekannten Städten/Umgebungen besser und schneller navigieren  |
-| Touristenbüros | Erhalten die Möglichkeit, Touristen eine klarere Navigation zu den Zielen zu bieten (die Möglichkeit, eine "Schnellliste" von Attraktionen hinzuzufügen). |
-| E-Scooter Nutzer  | Können genauere Anweisungen erhalten, was zu einer Verringerung von Unfällen und Mietdauer führt  |
-| E-Scooter- Verleihfirmen  | Können durch Umsatzsteigerung mehr Geld verdienen  |
-| Städte  | Werden sicherer und komfortabler für die Menschen, besonders für Touristen  |
-| Lieferfirmen  | Reduzierte Lieferzeiten und Lieferkosten durch verbesserte Navigation   |
-| Entwickler von Navigationssystemen  |Profitieren vom Verkauf ihrer Produkte  |
-| Notfalldienste  | Verbesserte Reaktionszeiten für Notfälle durch verbesserte Navigation  |
+| Touristen (E) | Können in unbekannten Städten/Umgebungen besser und schneller navigieren  |
+| Touristenbüros (O)| Erhalten die Möglichkeit, Touristen eine klarere Navigation zu den Zielen zu bieten (die Möglichkeit, eine "Schnellliste" von Attraktionen hinzuzufügen). |
+| E-Scooter Nutzer (E) | Können genauere Anweisungen erhalten, was zu einer Verringerung von Unfällen und Mietdauer führt  |
+| E-Scooter- Verleihfirmen (O) | Können durch Umsatzsteigerung mehr Geld verdienen  |
+| Städte  | Profitieren von mehr Touristen, die mehr Attraktionen besuchen  |
+| Lieferfirmen (O)| Reduzierte Lieferzeiten und Lieferkosten durch verbesserte Navigation   |
+| Lieferempfänger (E)| Erhalten Lieferungen schneller, da Lieferanten ihnen schneller finden können   |
+| Entwickler von Navigationssystemen (O) |Profitieren vom Verkauf ihrer Produkte  |
+| Notfalldienste (O) | Verbesserte Reaktionszeiten für Notfälle durch verbesserte Navigation  |
 
