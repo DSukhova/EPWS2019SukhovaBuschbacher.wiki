@@ -1,3 +1,3 @@
 # Domänenmodell
 
-![](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/blob/master/Dom%C3%A4nenmodell%202.Var.png)
+![](https://user-images.githubusercontent.com/22273089/69161248-27d3b680-0aeb-11ea-85e6-bc479ad3f135.png)
