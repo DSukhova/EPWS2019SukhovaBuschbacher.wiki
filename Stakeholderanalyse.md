@@ -1,4 +1,4 @@
-# Stakeholderanalyze
+# Stakeholderanalyse
 (E) - Einzelperson
 (O) - Organisation
 
