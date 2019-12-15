@@ -13,7 +13,7 @@
 | 02.12   | Code, UX, Design |
 | 09.12   | Nebenperspektive MCI für die Präsentation vorbereiten|
 | 16.12   | **2. Audit** |
-| 23.12   | Implementation  |
+| 23.12   | Implementation, Evaluierung, Redesign  |
 | 30.12  | Implementation und Bugfix  |
 | 06.01  | Implementation und Bugfix  |
 | 13.01  | Poster und Präsentation vorbereiten  |
