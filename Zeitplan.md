@@ -8,10 +8,10 @@
 | 28.10   | Stakeholderanalyse, Anforderungen|
 | 4.11   | Zielhierarchie, Alleinstellungsmerkmale,Risiken, PoC, Präsentationsfolien|
 | 11.11   |**1. Audit** |
-| 18.11   | Anwendungslogik entwickeln, Bibliotheken und Frameworks auswählen, Modellierungen und Modellierungsbegründungen definieren  |
-| 25.11   | Code, UX, Design   |
+| 18.11   | Anwendungslogik entwickeln, Bibliotheken und Frameworks auswählen, Modellierungen und Modellierungsbegründungen definieren, Use Cases  |
+| 25.11   | Code, UX, Design |
 | 02.12   | Code, UX, Design |
-| 09.12   | Nebenperspektive MCI PDF |
+| 09.12   | Nebenperspektive MCI für die Präsentation vorbereiten|
 | 16.12   | **2. Audit** |
 | 23.12   | Implementation  |
 | 30.12  | Implementation und Bugfix  |
