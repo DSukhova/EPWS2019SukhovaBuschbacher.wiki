@@ -14,7 +14,7 @@
 | 09.12   | Nebenperspektive MCI für die Präsentation vorbereiten|
 | 16.12   | **2. Audit** |
 | 23.12   | Implementation, Evaluierung, Redesign  |
-| 30.12  | Implementation und Bugfix  |
+| 30.12  | Implementation und Bugfix,  Evaluierung, Redesign  |
 | 06.01  | Implementation und Bugfix  |
 | 13.01  | Poster und Präsentation vorbereiten  |
 | 20.01  | **3.Audit**  |
