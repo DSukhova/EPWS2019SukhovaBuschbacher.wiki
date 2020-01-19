@@ -1,0 +1,5 @@
+### Fazit
+
+Für die Implementation der Simulation wurden sowohl die mikroskopische als auch ein großer Teil der taktischen Ebene realisiert. Um Ergebnisse aus der Simulation ziehen zu können, fehlen Netzwerkflussmodelle. Die Modifizierung der taktischen Ebene für invalide Personen und Kinder wurde auch noch nicht durchgeführt. Im Prozess der Implementierung kam es zu wiederkehrenden Bugs und einige Designentscheidungen wurden verworfen und es fand eine wiederholte Bearbeitung bereits geschriebener Methoden statt, was an einigen Stellen viel Zeit gekostet hat. Beispielsweise wurde eine Fehlerbehandlung für
+die Grenzen der Simulation erst später realisiert wodurch einige Methoden überarbeitet werden mussten. Im Schluss lässt sich sagen, dass die Implementations-zeit für die Evakuierungssimulation leicht unterschätzt wurde. Auch wurden Designentscheidungen der Implementation zu spät getroffen oder schlecht getroffen, sodass
+eine Überarbeitung betroffener Stellen nötig war. [Benutzerfreundlichkeit & Interface- Fazit einfügen]     
