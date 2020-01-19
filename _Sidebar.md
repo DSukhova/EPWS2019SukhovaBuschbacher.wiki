@@ -7,6 +7,7 @@
 * [Marktrecherche](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/4.-Marktrecherche)
 * [Stakeholderanalyse](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/5.-Stakeholderanalyse)
 * [User Profiles und Personae](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/8.2-User-Profiles-und-Personae)
+* [Erfordernisse und Anforderungen](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/8.1-Erfordernisse-und-Anforderungen)
 * [Use Cases ( Essential & Concrete)](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/8.3-Use-Cases-(-Essential-&-Concrete))
 * [Alleinstellungsmerkmale](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/6.-Alleinstellungsmerkmale)
 * [Anwendungslogik](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/7.-Anwendungslogik)
