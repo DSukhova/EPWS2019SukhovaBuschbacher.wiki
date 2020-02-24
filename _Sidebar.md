@@ -15,3 +15,4 @@
 * [Risiken](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/9.-Risiken)
 * [Mockups/UI](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/Mockups,-UI)
 * [Fazit](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/Fazit)
+* [Abreitsmatrix](https://github.com/DSukhova/EPWS2019SukhovaBuschbacher/wiki/Arbeitsmatrix)
